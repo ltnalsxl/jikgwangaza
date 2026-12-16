@@ -1,221 +1,48 @@
 {
- "updatedAt": "2026-12-16T22:44:49+09:00",
+ "updatedAt": "2026-12-17T02:47:47+09:00",
  "source": "Google News RSS (주요 언론사만)",
  "teams": {
-  "KIA": [
-   {
-    "title": "'250억' 미쳤다, 전상현·김태군 81억→홍창기 100억→외인 3인방 61억→김도영 8억...'광폭 행보' KIA의 '대권' 도전 의지",
-    "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5wQVVGU2FRcGo2S1RFOXZmZm5yNGREWk5CdEpIbHZ4RDhLWVpwV3M3NXAtTnFxMkF0MGdpYmFyaGluUmZDUGtQT3Q4cm02eUJRQTR4QVRBMjJaYTUzWDJqbA?oc=5",
-    "source": "마이데일리",
-    "publishedAt": "2026-12-16T04:32+09:00",
-    "pitchers": [
-     "전상현"
-    ],
-    "signals": {
-     "전상현": "mention"
-    },
-    "signal": "mention"
-   },
-   {
-    "title": "“길게 보고 야구했으면”…양현종의 진심, 일희일비 끝낸 이의리 반등 다짐",
-    "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9rTl9CUmpCZlUzQnpxMU1kQkczQ0ZYQVV5RzVTUFY2dG5jM1ZXZVVMVFI0eGlXSTNHME45Rk5vT3pCV2RlODlMbndCTVVmc19xYkVqbENqbFBrUDJ0RWNYbWRncG1QTWlpY0hKd1Y3S1QyQQ?oc=5",
-    "source": "스포츠동아",
-    "publishedAt": "2026-12-16T00:01+09:00",
-    "pitchers": [
-     "양현종",
-     "이의리"
-    ],
-    "signals": {
-     "양현종": "mention",
-     "이의리": "mention"
-    },
-    "signal": "mention"
-   },
-   {
-    "title": "“한국은 제2의 고향, KIA에서 은퇴할 기회가 생겨 감사해” 올러의 세 번째 시즌이 온다…가을부진? 문제없다",
-    "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5jU25IM1NLNXMzUVNHaWR6ZUZCbzhVOUJFTE5qaTFVa1hmbFA5QW9UUzBJSjA3NUYwN0lZMUxlNmJQN0NTZVE4MEZQSG9mTlRleVVIVzAxWFZJaFk5WGtaRQ?oc=5",
-    "source": "마이데일리",
-    "publishedAt": "2026-12-14T08:10+09:00",
-    "pitchers": [
-     "올러"
-    ],
-    "signals": {
-     "올러": "mention"
-    },
-    "signal": "mention"
-   },
-   {
-    "title": "'KIA 팬들 그저 좋다' 네일 27억→24억 삭감 희생, 올러+카스트로 안 떠난다…\"네일 보너스 합치면 80억 벌었다, 카스트로 더욱 좋아질 것\"",
-    "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1Id0lQTEt1bEF0Uk1SOXlTRng0QVdpSW9PMHRNak9NcEtCQW9WUzJzTHFvUmNVN0pTcEFPTDRPcHFsaTFnblBUNm1sa0g4YWJ1MHNRV3lhZUp5UTNLN2c5RA?oc=5",
-    "source": "마이데일리",
-    "publishedAt": "2026-12-13T04:41+09:00",
-    "pitchers": [
-     "올러"
-    ],
-    "signals": {
-     "올러": "mention"
-    },
-    "signal": "mention"
-   }
-  ],
-  "삼성": [
-   {
-    "title": "“토종이 잘해야 팬들도 즐겁다” 195억의 사나이, 삼성 원태인이 ‘레벨업’ 다짐한 이유 [SD 베이스볼 피플]",
-    "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9Va3Nva0RRWHFhY2pPbGdHWmQxc1ZOWDhHOWxqa0ZrR2ZUMWYxSE5qbGhJMkdQd0JKSlcwTzMwb0NZclRPclJUdVBmc0huR3djOTQ0RGk5NDY1YXI1WWNTRlJKZWg1UTNZS2FjTWlybzcwUQ?oc=5",
-    "source": "스포츠동아",
-    "publishedAt": "2026-12-16T15:11+09:00",
-    "pitchers": [
-     "원태인"
-    ],
-    "signals": {
-     "원태인": "mention"
-    },
-    "signal": "mention"
-   },
-   {
-    "title": "매닝→오러클린→페덱, 그리고 새 외인 물색…삼성, 이번에는 시행착오 없앨까",
-    "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFAzbVo0endmY1JsT1llUmNKa1VhUUR2bWtzd0JNMG1XME93cjBWd3VqbENKQk5ja3A3eXdYTTJrdFFVZkNpSzNsU2hZcnIwcmgyMXh3a2YxQmtPY0gzcXltZXN0SdIBY0FVX3lxTFAzbVo0endmY1JsT1llUmNKa1VhUUR2bWtzd0JNMG1XME93cjBWd3VqbENKQk5ja3A3eXdYTTJrdFFVZkNpSzNsU2hZcnIwcmgyMXh3a2YxQmtPY0gzcXltZXN0SQ?oc=5",
-    "source": "스포츠경향",
-    "publishedAt": "2026-12-16T14:01+09:00",
-    "pitchers": [
-     "페덱"
-    ],
-    "signals": {
-     "페덱": "mention"
-    },
-    "signal": "mention"
-   },
-   {
-    "title": "'4년 뒤 해외 재도전' 원태인, 구속 숙제 확인…\"내 장점 극대화할 것\"",
-    "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1tVzB3NTdObnpBakUwY2h0MW9KYnd1R1RZdVpvRENpVm05c1NXTG9uMkxwS3dXeFdmbHFfWlpQWDQ3ZzlVazlaN25tWUZZSmNOTElha1FyeENZVThXaWszeHpod3ZRRVhteWNsbUlFSTIwdmJPeEUtc9IBeEFVX3lxTE1tVzB3NTdObnpBakUwY2h0MW9KYnd1R1RZdVpvRENpVm05c1NXTG9uMkxwS3dXeFdmbHFfWlpQWDQ3ZzlVazlaN25tWUZZSmNOTElha1FyeENZVThXaWszeHpod3ZRRVhteWNsbUlFSTIwdmJPeEUtcw?oc=5",
-    "source": "뉴시스",
-    "publishedAt": "2026-12-16T13:00+09:00",
-    "pitchers": [
-     "원태인"
-    ],
-    "signals": {
-     "원태인": "mention"
-    },
-    "signal": "mention"
-   },
-   {
-    "title": "국내투수 전성시대 열린다?…곽빈·구창모·안우진·원태인 등 경쟁 치열",
-    "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFB2cGhZM3VvcU10UWFGbWlWbVpzaU9GbUcyWDAzdVM2MEdmZXNxN2ZDcjZySzVXQnBRMm9Za1dBYWl4b093UVd3R2hxS0ExdjRBUS12WmV4ZXAxd3Q3Nkh2SHR4cHRQSWExdkhjU2MxZy0xQQ?oc=5",
-    "source": "스포츠동아",
-    "publishedAt": "2026-12-16T11:30+09:00",
-    "pitchers": [
-     "원태인"
-    ],
-    "signals": {
-     "원태인": "mention"
-    },
-    "signal": "mention"
-   },
-   {
-    "title": "후배 넷과 함께 떠나는 원태인의 미니캠프…\"저도 배울 게 많죠\"",
-    "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5WaU5mbWs2X2w3cXVKQmtib1lJWVgxODJTTExBQVJLdmJHc2RyUk81V0VmY3p2cU9OSmNBeXpWWGVHYXdBREJQZzJGSk42WXEtWWRfak1lLVRBUkVUZHd0dNIBeEFVX3lxTE5kb09wNW9oS0dOU1U0a3RDU0c0aUlWdnNYbHh6bDZiMVBsMjZONWJjanVKRnk2d0Rac2pQbGNZUlpZdVJwLVg0d1hnOE1pZklvZFMtSkR5SHpsVE55MGNNcVJHTG9hbmZSRzhfU3MyVUt4bnFlYS16Wg?oc=5",
-    "source": "뉴시스",
-    "publishedAt": "2026-12-16T06:00+09:00",
-    "pitchers": [
-     "원태인"
-    ],
-    "signals": {
-     "원태인": "mention"
-    },
-    "signal": "mention"
-   },
-   {
-    "title": "페덱 떠난 삼성의 새로운 1선발은 '164km' 파이어볼러? → 보스턴 특급 유망주 출신 마타, \"메디컬 테스트 위해 한국행\"",
-    "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE45TDJLRTRoMFU4VHF4UWxiZmZKMm9nY3F0Y3h3bEpUTldXbnB1YWtCNWY1dTZ2ZklWRVJNeEp1MVlXVGZRX1dzaWJsSUpEUzVrMlRpaVNkcVNicURyTXRLR0t4ZUhIWkFIaGdxSTM4R1dMdm80?oc=5",
-    "source": "인터풋볼",
-    "publishedAt": "2026-12-16T05:57+09:00",
-    "pitchers": [
-     "페덱"
-    ],
-    "signals": {
-     "페덱": "mention"
-    },
-    "signal": "mention"
-   },
-   {
-    "title": "삼성 빅뉴스 떴다! 160km 괴물 외인 KBO행 임박→왜 페덱 대체자 거론되나 “메디컬 테스트 위해 한국행”",
-    "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9ESE16cUIyYkZ3SUdNVGJTb0tpVFlGSnJyWl9GanpyeThLSENrZHpOTkl3SW5CSnNBU0tiVHhmRkJRWWFuZ0hZTjEtdWkwWGdxWlZvcw?oc=5",
-    "source": "OSEN",
-    "publishedAt": "2026-12-16T04:09+09:00",
-    "pitchers": [
-     "페덱"
-    ],
-    "signals": {
-     "페덱": "mention"
-    },
-    "signal": "mention"
-   },
-   {
-    "title": "삼성, 올해 안에 가능할까?…'먹방 전문' 2人 재계약 총력전→이탈은 구자욱·페덱으로 족하다",
-    "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5qdENMMndsalF0R2ZOV2VaQnBRWmZNZ3ljMXFNTEJPUkhKcnQ3UVA4S28wZ0NFSFdKOVlfSW5fbGJMM0hBU3JfQlQ2T2dsaTdOSUU4cA?oc=5",
-    "source": "엑스포츠뉴스",
-    "publishedAt": "2026-12-13T23:02+09:00",
-    "pitchers": [
-     "페덱"
-    ],
-    "signals": {
-     "페덱": "out"
-    },
-    "signal": "out"
-   }
-  ],
+  "KIA": [],
+  "삼성": [],
   "LG": [],
-  "두산": [
-   {
-    "title": "국내투수 전성시대 열린다?…곽빈·구창모·안우진·원태인 등 경쟁 치열",
-    "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFB2cGhZM3VvcU10UWFGbWlWbVpzaU9GbUcyWDAzdVM2MEdmZXNxN2ZDcjZySzVXQnBRMm9Za1dBYWl4b093UVd3R2hxS0ExdjRBUS12WmV4ZXAxd3Q3Nkh2SHR4cHRQSWExdkhjU2MxZy0xQQ?oc=5",
-    "source": "스포츠동아",
-    "publishedAt": "2026-12-16T11:30+09:00",
-    "pitchers": [
-     "곽빈"
-    ],
-    "signals": {
-     "곽빈": "mention"
-    },
-    "signal": "mention"
-   }
-  ],
+  "두산": [],
   "KT": [],
   "SSG": [],
-  "롯데": [
-   {
-    "title": "‘전원 규정이닝의 함정’ 아쉬움 남겼던 롯데 에이스 박세웅, 안정감 되찾아야 하는 2027시즌",
-    "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBqQ2FYWFRvVjlmaUl2UjZiaW1rZzgyMHJUQXpRZnhZd2t5S2RrNDlHcThsX1ktQVE0cF9YZG5TbzJvWG94eHdUSGlXNjBGUlZNdFROLUxOV3pJRUpfMFM0aGhRMzYxcVdZQ01oUXd5bG9xUQ?oc=5",
-    "source": "스포츠동아",
-    "publishedAt": "2026-12-15T15:38+09:00",
-    "pitchers": [
-     "박세웅"
-    ],
-    "signals": {
-     "박세웅": "mention"
-    },
-    "signal": "mention"
-   },
-   {
-    "title": "`홍민기·이영재 있기에` 롯데, 베테랑 좌완 함덕주 영입안한 이유일까",
-    "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1GVXpLZzc1RW5qUWtrcDQ3d2l1QTY0WXhDMzVlM2JQdHVKNW5MQXpfcmlEQUVyQWlFZGxya1ZIS1JtZWpNazZ1M0J1cjgxWHZiNUt2Xzh3aHNPS3B4elMwRg?oc=5",
-    "source": "마이데일리",
-    "publishedAt": "2026-12-15T09:34+09:00",
-    "pitchers": [
-     "이영재"
-    ],
-    "signals": {
-     "이영재": "mention"
-    },
-    "signal": "mention"
-   }
-  ],
+  "롯데": [],
   "한화": [],
   "NC": [],
   "키움": []
  },
  "news": {
   "KIA": [
+   {
+    "title": "\"솔직히 속상하고 분했다\" 도쿄까지 가서 '유일 미출전', KIA 김태형은 독기를 품었다",
+    "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1OMUZfNmg3dnhZNVhXdzY2ek1xZzJ6amc1eTlkbnNWQjAxMTJDUUZiRlpMT0tkMG9FUi1NQVVjSjVpc1V1VGs4U3ZhSEUyT21PYXd1M2c5RGVmYUFWZklzYVdiYmZ2RWtZREHSAW9BVV95cUxNSXZCSW5wZWhjQ3RjVDFHcUVxZTNPOWRweC1OYy1PVUM5aHBNRWs1c1JDRDZaVnhqQWhuakE4U2tXWjV5UU51RlB0VzYzbTlKSE9IZjY2X2R5Z1k2Zm54QVBlNDVHbHhCT2xweWpuTFU?oc=5",
+    "source": "머니투데이",
+    "publishedAt": "2026-12-17T02:11+09:00",
+    "teams": [
+     "KIA"
+    ]
+   },
+   {
+    "title": "'고작 8억?' KIA 슈퍼스타, 최소 1619억이다…\"최고 영입\" 일본 김도영 못 넘을 이유 없다",
+    "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9xelVyQ2FfQjRKN3pvUGMwd3dvckxnbkk5ZXZMaVhMX29ObWdYSHU3S0hfQkp0WEE3YVdFVFJYWnUzMk9nLWp1b1dFLUZVRHMtUlVmS2h4SGFfRUxFUVRZUEdnZnRvdm1FbXBMZnpadGN3X3JIOGRkWS1CZzV3QQ?oc=5",
+    "source": "스포츠조선",
+    "publishedAt": "2026-12-17T01:22+09:00",
+    "teams": [
+     "KIA"
+    ]
+   },
+   {
+    "title": "'FA인데 에이전트도 없이' 해외여행 다녀온 김호령의 배짱…믿는 구석 있었나? KIA와 협상 본격화→키움은 \"아직 접촉 없다\" 관망",
+    "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE4xay1iZjgtN2hQbU1iSzVKbzhyclkyZm5GeHoyV3RaWnpyTmF0bHRsZkJHQVZoTzFnUEEtbFI1LVlwMk5UeUhJOGcyT1BaS2ppRUhGakgzM09mWS1yT1NudXc5SkszQk5lcmFvazFMMlZra0MxOXgwOXlPcGVJUQ?oc=5",
+    "source": "스포츠조선",
+    "publishedAt": "2026-12-17T00:56+09:00",
+    "teams": [
+     "KIA",
+     "키움"
+    ]
+   },
    {
     "title": "김유영·윤호솔·최지명 '3연속 투수 잔혹사' 깰까… KIA 20인 명단 받아 든 LG, 18일 운명의 선택",
     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBzUEVJVDBtdkJGVVAzQXVldl82WXc4eG5DYUx5MXViVG16aG9FTDd4VDJ4NlF5dUZYSEpieHlkNkFWRDZFTF9uSHIyckZ5am5WRVVaLXNZWG9hZw?oc=5",
@@ -331,36 +158,19 @@
     "teams": [
      "KIA"
     ]
-   },
-   {
-    "title": "프로야구 KIA, 신인 선수 커뮤니케이션 역량 강화 교육",
-    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBXT0oxYTQ5YV9JZFBtZzRaQzk1QUpsRTNZa3dXYTFGcWkxX1VZdkhoTWRObUxvVkNmNG5WTFJpZE1yTDFHaGp3eVJxSzlZcVU1cGU3OXpPeW1xaVXSAWBBVV95cUxNcF9vbktrVmRSWFZJRDFSSnpZVkRTWi1sX000X1A2RWVNSDZaR2h3NDJsdHRLSzllNnYwWTJvMFpjOHZ0dU1UMnA0UjhNMnV5UVFGUnZ0UUhObS1lT2l4elE?oc=5",
-    "source": "연합뉴스",
-    "publishedAt": "2026-12-16T14:26+09:00",
-    "teams": [
-     "KIA"
-    ]
-   },
-   {
-    "title": "KIA 신인들, 대한체육회 주관 커뮤니케이션 역량 강화 교육 수료",
-    "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNd2FXV3NMeks1Z3ZvSzZLbnlHUlY5aGNiM1R5RDB0dm9IeW9KNTVHYXZFTFNYbC1XTUdSY3BwUjA3R2o3TkgxOVVSX0kwZjF3WVg5OUtsZGlBdVZUN0dJeFBlS1lBQ3ZHY0FVTnI0U0ticjFadXozMTMzc2Fad1hvZw?oc=5",
-    "source": "이데일리",
-    "publishedAt": "2026-12-16T14:21+09:00",
-    "teams": [
-     "KIA"
-    ]
-   },
-   {
-    "title": "KIA 특급 신인도 배웠다! 이호민 등 18명, 프로 데뷔 앞두고 SNS·인터뷰 특별 교육",
-    "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5BMFJCX1oyUzV2T25RMEo1UjdwSFJIYUJjX3N1NE1nbmtKS0RPSnQ2b0JBdnYtak5vcUlqMFpWQm84dXZMZ2hmZjJDNlE5UnBGTkJBQzVEeGIxbTItUlllSWxNNEtRak5VUnfSAW9BVV95cUxPWlZsdGdCLTFMNWdpZXFZSU4xakg4d2NWUk13NHdZM0xGTEctclZORnNQNUpBdVJRT0diQ2Ywc2h4MnpVc0tSczZnT18zZ2RTWEZJdTlWdlcxSmc0NmlYM0ZYOTlBaVlBN1lhMXNxS2c?oc=5",
-    "source": "머니투데이",
-    "publishedAt": "2026-12-16T14:20+09:00",
-    "teams": [
-     "KIA"
-    ]
    }
   ],
   "삼성": [
+   {
+    "title": "\"속이 새카맣다\"던 박진만, 또 반복할 순 없다…164km 파이어볼러 삼성행? 메디컬 벽 넘어야",
+    "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5JYldtSUdMZVVDOVZKdmxHaVp3ZXMxYk5OcFVEc1ZvSGZEa1kyWF9TZERFM193YVVTdk9ScloyREhEYjMyRkFVWXJ2aGVnUHlpU1BscE1ZNEEtRERrZ0dBTWJoS0IwZUxVMFppZzA4emw?oc=5",
+    "source": "SPOTV NEWS",
+    "publishedAt": "2026-12-17T01:23+09:00",
+    "teams": [
+     "삼성",
+     "롯데"
+    ]
+   },
    {
     "title": "‘1년 뒤 FA’ 김지찬·박성한 행보 벌써 궁금해…NC 65억원·롯데 35억원 여유, KIA도 여차하면? 흥미진진",
     "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9CZkk0U2FhUGxYTUR2TGpJNWExbzBFd1pqMHQ3Uk1kNXQzUVBfMDJPa0tCSHI0MU9relVoS3B3N0FSOVdkY2xaLUNvOWhmdml1WUZseXZueXoxYmlDM3lPMA?oc=5",
@@ -372,18 +182,6 @@
      "롯데",
      "NC",
      "SSG"
-    ]
-   },
-   {
-    "title": "'롯데 보유' 부산 vs 광명·천안, 'SSG·KT·삼성 격돌' 인천·수원·대구 구도 확정! 돔구장 각 1곳만 낙점",
-    "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5udHF5ZGFwUUtjMnh0Z20xM3A0X0hDYm5Xc1RIRHB1dGNldldIelJLZUVSUkh4NERwbFh0T0poaVh1YVJTMHpXb0J0Mm1LQnFwai1xTUtPOU9qdGVrUkNoNG9VdG1rM01lTHfSAW9BVV95cUxNenZoY3ZHLWNxQ0Z1aVBlS0NXa0hPX0x4OURpZXRkQTRIaTZtOTBNVm1IVWNEcS1sTThIY0RCekRJem5Za2ZuWkJSNU9BdXQ4b0pNVkNsSlRpd2tmSFhUeEVwdlhhY2wwd0hsYS1IMWM?oc=5",
-    "source": "머니투데이",
-    "publishedAt": "2026-12-16T19:04+09:00",
-    "teams": [
-     "삼성",
-     "KT",
-     "SSG",
-     "롯데"
     ]
    },
    {
@@ -425,15 +223,6 @@
     ]
    },
    {
-    "title": "KBO리그행 언급된 ‘투심 최고구속 157㎞’ 브라이언 마타, 삼성 리스트에 있다…변수는 ‘팔꿈치 부상 이력’",
-    "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5JUHNuaTNuQkgwNU80OXlGa3J4WEg3Yl9OV0JQTkM3b1V1T2szVXBHeTByWTZRMFVoY1U4bkZiRmF4RnRqakJrWmFCbjc1TkcwYmotanlFc244RWpoM0lrQkpqOVRCOEJjS1A0aEp0THRiZw?oc=5",
-    "source": "스포츠동아",
-    "publishedAt": "2026-12-16T17:20+09:00",
-    "teams": [
-     "삼성"
-    ]
-   },
-   {
     "title": "“돈은 KIA가 더 많았다”라고 밝힌 최형우, 왜 ‘삼성 복귀’ 선택했을까",
     "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5wT3FJTHFINk5OdFd3UzVKam4yY2tYcUg0R2s1cHBpYURtVV9udUdaZlNTOUJUSjVuSTVOS1F3ZUJXQUVwNlNpZzlGanFrT2ZOcmNiZ1dnOFNpc0M1VzdpVGpDc3h2WlRMX1c1eGdCTV9OQQ?oc=5",
     "source": "스포츠동아",
@@ -451,15 +240,6 @@
     "teams": [
      "삼성",
      "KIA"
-    ]
-   },
-   {
-    "title": "“토종이 잘해야 팬들도 즐겁다” 195억의 사나이, 삼성 원태인이 ‘레벨업’ 다짐한 이유 [SD 베이스볼 피플]",
-    "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9Va3Nva0RRWHFhY2pPbGdHWmQxc1ZOWDhHOWxqa0ZrR2ZUMWYxSE5qbGhJMkdQd0JKSlcwTzMwb0NZclRPclJUdVBmc0huR3djOTQ0RGk5NDY1YXI1WWNTRlJKZWg1UTNZS2FjTWlybzcwUQ?oc=5",
-    "source": "스포츠동아",
-    "publishedAt": "2026-12-16T15:11+09:00",
-    "teams": [
-     "삼성"
     ]
    },
    {
@@ -491,26 +271,84 @@
     ]
    },
    {
-    "title": "'4년 뒤 해외 재도전' 원태인, 구속 숙제 확인…\"내 장점 극대화할 것\"",
-    "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1tVzB3NTdObnpBakUwY2h0MW9KYnd1R1RZdVpvRENpVm05c1NXTG9uMkxwS3dXeFdmbHFfWlpQWDQ3ZzlVazlaN25tWUZZSmNOTElha1FyeENZVThXaWszeHpod3ZRRVhteWNsbUlFSTIwdmJPeEUtc9IBeEFVX3lxTE1tVzB3NTdObnpBakUwY2h0MW9KYnd1R1RZdVpvRENpVm05c1NXTG9uMkxwS3dXeFdmbHFfWlpQWDQ3ZzlVazlaN25tWUZZSmNOTElha1FyeENZVThXaWszeHpod3ZRRVhteWNsbUlFSTIwdmJPeEUtcw?oc=5",
-    "source": "뉴시스",
-    "publishedAt": "2026-12-16T13:00+09:00",
+    "title": "‘4년 뒤 해외 재도전’ 원태인, 구속 숙제 확인…“내 장점 극대화할 것”",
+    "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE41N2E3Rk95SXdXaDFLZkV2YWlRZU9leENsOHM3WmtkbVloeE4yX25NWDNxWlc3cGdWUWpKbzd1SVM5QzJ2bjNpZ0dlYnNrelprREJCZkRhSWFNN0prVjVxdGRHZlBvQ25HLXU0WWhvR2tZRVc50gFmQVVfeXFMUGVSX2s5d3h3eWl1VExqeF9NM05UQTV3VFRoMUNGb1ctVUtIU0szZHQ1bnljNGRySVRLVHBWMGV1Tnluem16UUtMdmF5d1dVajhrZ1NuT2ZRLWFSWW1Weldjc3RlV3dR?oc=5",
+    "source": "동아일보",
+    "publishedAt": "2026-12-16T13:08+09:00",
     "teams": [
      "삼성"
     ]
    },
    {
-    "title": "미니캠프는 ‘야구계의 노블레스 오블리주’...올해도 원태인, 구창모, 최형우 등 연이어 미니캠프 계획 공개",
-    "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFA4dS10aHFtWEszWnkwZmlIeXR0d1pTa0hnY3V4bDhoVXpWOGp3ZUdWTXZRcTVCT0dJeVc0RUctRThCTGRzcTJXeHFTa0ZVVThYNzRMNkhGb3VwTDJxUkU1RnhsR2RJT3BIREd4YnVtbFk2VWY5ODMxWQ?oc=5",
-    "source": "서울신문",
-    "publishedAt": "2026-12-16T12:35+09:00",
+    "title": "삼성·롯데·한화, 엇갈린 스토브리그 행보…FA 시장 온도 차",
+    "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE55OS1hQXhuaF9HVFdCM1NYQXA5YURiMGR0Q3gzWGZIMWJXMnE4cXRFLVUtcVVmMTNXbzJjRzlCTWtiODVadjV2d3UzdXlKeFk3UWlnZmJraGsybFY1OUpsSTBJa3V5TlBQN0dabHVET2FvTUFBSHNzT2V0TdIBf0FVX3lxTE82Z01ab3JiU3JQTEFGUXozSGNlN2J0V1RIeG50QTBCdUh6azZzTFQ1bk1HUTlEMnlfdk5VT0x1SWJoeV8wa0dfT1VQU2VIMEIzRlVNYThnMWNFcVhTSXRaVGllUFkzaWtrMTlwcG1mMFI5QW9HMmNJb3IxUzQyX2M?oc=5",
+    "source": "데일리스포츠한국",
+    "publishedAt": "2026-12-16T12:53+09:00",
     "teams": [
      "삼성",
+     "롯데",
+     "한화"
+    ]
+   },
+   {
+    "title": "국내투수 전성시대 열린다?…곽빈·구창모·안우진·원태인 등 경쟁 치열",
+    "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFB2cGhZM3VvcU10UWFGbWlWbVpzaU9GbUcyWDAzdVM2MEdmZXNxN2ZDcjZySzVXQnBRMm9Za1dBYWl4b093UVd3R2hxS0ExdjRBUS12WmV4ZXAxd3Q3Nkh2SHR4cHRQSWExdkhjU2MxZy0xQQ?oc=5",
+    "source": "스포츠동아",
+    "publishedAt": "2026-12-16T11:30+09:00",
+    "teams": [
+     "삼성",
+     "두산",
      "NC"
+    ]
+   },
+   {
+    "title": "\"돈은 KIA가 더 많았지만, 조금 서운했다\"...'우승 청부사' 최형우 드디어 밝힌 비화, 왜 삼성 복귀 택했나",
+    "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFB4ZU4yb2NieGE3c3BxRjl4cUZsS2ZIRVdSeHNkOFF2X3lKdTNybGZLN2xpRHJ2WVFDVEE5R3ZTRlJSbFl1TER1RzNiT3BwRklBVjF2UVhIZ3ZhWnJwVkZtUlZZTXBvNTl4QXfSAW9BVV95cUxQUVRsdFhYcmpVak9VclZiSVc5OWRad3RTWWd4MVdHdUtnMExjREUwR19oVUhidHg1ZzZhZGY3Q1lnc2pqZV82M2kwRnd2cmFLcmtIN251TXJ1ZUJ4SWwyNzJIcDREbWVmVHJ4ZFFnZjQ?oc=5",
+    "source": "머니투데이",
+    "publishedAt": "2026-12-16T09:39+09:00",
+    "teams": [
+     "삼성",
+     "KIA"
     ]
    }
   ],
   "LG": [
+   {
+    "title": "박동원, LG 단독 입찰 중론 맞지만... 업계의 다른 시선 \"진심을 보는 선수, 금액 낮아도 옮길 수도\"",
+    "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFB4emtZSllMaXdGdkR2dFEyQUdIRXYxNk5WbXZ0RGJGY3g5SjlrcWFSdGdSUW1kbnY1N01vNFUyWHhFQ0lndVJoN1Rielo4dUtBU2V6OVFfOFhSUkJmbmY2NC1xWlh5azFjT2fSAW9BVV95cUxOdktuZHFaQU1BREpoOUxvNmhYakVkWHFLZjAzbVc5YWlyX2M3d2NxSXpGckFyY1BNQXVfMU1IMzVhbW9ZRWhSZkxxNnJCQWFXV2NwUHFxZDZLdWs2eDBaY2hGRXJEM0tZNFpIMlVfcnM?oc=5",
+    "source": "머니투데이",
+    "publishedAt": "2026-12-17T01:11+09:00",
+    "teams": [
+     "LG"
+    ]
+   },
+   {
+    "title": "4년 동안 2차례 우승 주역 포수였는데…FA 박동원, 4년 계약 제안도 못 받고 홀대 받나, 타 구단 제안 받으면 떠날 시나리오",
+    "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE55MFViZXUtVXhKUU9RY0Zoc3hKb29zTjZUbktjcUkyN1l5bERaeFJiZjVOdTZVRVEzaHZnNWI0ejIwTkNKOW54V3k5WldsY0dZa1VqZw?oc=5",
+    "source": "OSEN",
+    "publishedAt": "2026-12-17T01:10+09:00",
+    "teams": [
+     "LG"
+    ]
+   },
+   {
+    "title": "\"LG 선배들 수비 많이 봤는데…악착같이 해서 따라가 볼게요\" 타율 0.492 꾀돌이가 LG에 간다",
+    "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9ja2otQzZFVmFXS0VOTDhZeG4tZk00ZWJSN1FOTmI4N2VzR0JlVlNublZ3SkRJamx2NkZTMFc5WnNBNDVhTUtsd1o5aFhmdWdvMHZlTnRFbHF2TUViVDdvU0t5NG5EUVQ3YW4wSFR3LXI?oc=5",
+    "source": "SPOTV NEWS",
+    "publishedAt": "2026-12-17T00:25+09:00",
+    "teams": [
+     "LG"
+    ]
+   },
+   {
+    "title": "“자발적 훈련 여건 제공 위함”…LG, 잠실야구장 3루 불펜에 비닐하우스 설치",
+    "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1BclVta3VDVk40TTlvbmhPV0dER2UyQVp0eGJWeEljT3FpZWloX1FpeWtON1NBbmx4WHVsaEpuZktjb29DbHJBYzhDeEVwNnlJVFJ3?oc=5",
+    "source": "매일경제",
+    "publishedAt": "2026-12-17T00:10+09:00",
+    "teams": [
+     "LG"
+    ]
+   },
    {
     "title": "김유영·윤호솔·최지명 '3연속 투수 잔혹사' 깰까… KIA 20인 명단 받아 든 LG, 18일 운명의 선택",
     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBzUEVJVDBtdkJGVVAzQXVldl82WXc4eG5DYUx5MXViVG16aG9FTDd4VDJ4NlF5dUZYSEpieHlkNkFWRDZFTF9uSHIyckZ5am5WRVVaLXNZWG9hZw?oc=5",
@@ -577,15 +415,6 @@
     ]
    },
    {
-    "title": "샐러리캡 소진율 1위…LG가 FA 시장서 소극적인 이유[초점]",
-    "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBtZjN0ODM0Z3A2NWxXa0lyQ0owWExFN1ZsTGRIa19LZ0xIMTl1aEYwV1l1Vm1ZT1pUYTl5SVEzT1NrVlNnLWUtSWp2VnhMb0t6WEdPVHpmeUVaa1l6MXVmLVc2UE5jUWExMWNVX0dkOVfSAXRBVV95cUxNdERLeHBGa0hOM3VSTnpsM051bGh0MV90NkhiRkFWV0Fqd0ZiaEp2RnVvdWUwbXFnY19xeWZXOGVxVThRUGYyd3hFUmUwTmNsZjdkdURoTEt5RWd3d0Q5cUZFU1pSVE9hVkRwbGtBRVdscXRQQw?oc=5",
-    "source": "스포츠한국",
-    "publishedAt": "2026-12-16T16:35+09:00",
-    "teams": [
-     "LG"
-    ]
-   },
-   {
     "title": "'잠실구장에 웬 비닐하우스가?' LG의 특별한 겨울나기, 투수 부상 21차례 악몽 되풀이하지 않는다",
     "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE95eWNGaENLOERLa204SlVVUk5vR1JnaklLZS13WUVVVndrMFJXRmQyR2JaUkhQRG56dDN0WHUtUnhYckd3bmFPQTJLYkpZTTVmZjVCWkpRVFlLRVQ0MGdjTmxyMGRQOHlfdXfSAW9BVV95cUxPQ0hrVlpZbUNoZlR0Z3lVMk4yVTFwdE4zbnFBdTJBSTVhY2F4cDdOLU5ranhQQUR0N3FCSGRPVC1hZml0c2MxS05faTltallkRGNyN0ZibEMyTjhfZWJ2bDB5ckpMYWRuOXF2aTJ1TEU?oc=5",
     "source": "머니투데이",
@@ -613,38 +442,10 @@
     ]
    },
    {
-    "title": "KIA로 떠난 홍창기, 누굴 유산으로 남길까…'보상선수 잔혹사' LG 선택에 시선집중",
-    "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1HYjJlWnhhM0RiRDdNRGhBYUctNEFyTFNHb3BsV2swOFB0RUU5cUdISUVkU0Y5c21mQVpBRkZRcnkxMFc4OUVuTlNrUzIwNDRiT1dXaw?oc=5",
-    "source": "엑스포츠뉴스",
-    "publishedAt": "2026-12-16T12:27+09:00",
-    "teams": [
-     "LG",
-     "KIA"
-    ]
-   },
-   {
     "title": "‘타율 0.492’ LG 신인 김건, 이영민 타격상 수상…이영복 감독은 지도자상",
     "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE00Ul9CZHc0OXpGNVhOSnlHLWNaUFJMTzc2QjhZZGUtclRTWGVmOFhRYWpmYXdnOWd5ekFiRUpXQUVONG5Yc180MW5lZDl6d0dOYWs5ZVdCZEpBNTg?oc=5",
     "source": "일간스포츠",
     "publishedAt": "2026-12-16T09:46+09:00",
-    "teams": [
-     "LG"
-    ]
-   },
-   {
-    "title": "타율 0.492… LG 신인 내야수 김건, 이영민 타격상 품었다",
-    "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOTWdaQ3ZkWjVTY3laZ2d3ekt4aHNaQTJsbTBINHBUcnFlSk1pT3BNbkN3anZrdkhLczRZak9rVmhBbVllT0Jtb3F5WmdEZ3lZS0g1NFdQblJVdUkxSE85UjQ1MmZwWmI2bmFaTDByWFdZaGJYdHVvZXpyMjVjWUlpMA?oc=5",
-    "source": "이데일리",
-    "publishedAt": "2026-12-16T09:11+09:00",
-    "teams": [
-     "LG"
-    ]
-   },
-   {
-    "title": "프로야구 LG, 가장 많은 돈을 썼다…'연봉 137억원 지출 1위'",
-    "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE92elJFNENSaFQ2RDJHVlFLTGJ6RkVzUXU5VEZXN0Y0c3NOOEJWNXpkTXZLQ3ZhR2FWY0ZGYVB0dnJuNjlRQVF6dlJlRW5yMUlPcDVITlBTUS1rMnJKVUVEY0s5LW5Uemgzc3c?oc=5",
-    "source": "아시아경제",
-    "publishedAt": "2026-12-16T08:00+09:00",
     "teams": [
      "LG"
     ]
@@ -745,6 +546,15 @@
     ]
    },
    {
+    "title": "“야구 하는 자세가 좋아졌다” 성장통 겪은 안재석, 2027년 두산 공·수 핵심 돼야 한다 [SS시선집중]",
+    "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBMVlNMQzVob0ltck9uQ1FISS05djhrUGxSTVlZRllCSHNDUGVydTB3d195ZERFX3pqRmZUTUpTV1NzZTg1ZmZEb0gtZlVPdDY2dGFNXzZlOXY?oc=5",
+    "source": "스포츠서울",
+    "publishedAt": "2026-12-15T07:50+09:00",
+    "teams": [
+     "두산"
+    ]
+   },
+   {
     "title": "[준PO]롯데-두산 사직 3차전, 시구자는 영화배우 송일국",
     "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFAwYjJFS1lkZldkVU9YZGNHTXhjVEt4LTVhV2pydEJjWFc5OXlGM1Q1OW9maG1UZmRCSTRHOXJsTW9ELXpmQkM5M0hrd1NYNXVnREh1QWVVYw?oc=5",
     "source": "조이뉴스24",
@@ -795,18 +605,18 @@
     "teams": [
      "두산"
     ]
-   },
-   {
-    "title": "내년이면 마흔인데, 2년 50억 보장 괜찮을까→102승 레전드 외인 작심 반박 “나이가 뭐가 중요해, 두산서 큰 역할 기대”",
-    "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBFeVc3Q3l1MzFxX1J4MTJ0T095RHJ5cWduZUkwdEhCWDd5bEExeEQ4NGxqMC1UQnduM3hoeFhzSy1PWlFYWms0b3JOckk2Mk1sbUZvbzVNaVplZHluS2hPS3QyVjUzTWRIQnfSAW9BVV95cUxQNWVxd0FpcHc0bU5NY2d3WmV4UUJWRHZjMG9jSUlxZUhHcF9sVTdJZ0JJX0ZCM2NoWi1wZXJMZ3VVZGxkRGdXTXI2ODhvOTdkSnM0bGoyS05QNWdTenhMVjZmUHYtbndCelV3OExaT0k?oc=5",
-    "source": "머니투데이",
-    "publishedAt": "2026-12-14T06:11+09:00",
-    "teams": [
-     "두산"
-    ]
    }
   ],
   "KT": [
+   {
+    "title": "'입장 수입 3% 적립→5천만원 상당 기부' KT만의 남다른 연고지 사랑법, 제15회 수원 사랑의 산타 행사 성료",
+    "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1LOXkwb0NSYUVjdmVvZW9IWGhwc2VqOUVNY1ZTcVQ5cTk5VnJVZ0N0YW9lNFp6d1RIRDlBcUZBZ2tLTzE5WHFTN1BEcUtyWEZfVnVQM1ZMZWJMUjQ1Smhmb3JJak1WZw?oc=5",
+    "source": "마이데일리",
+    "publishedAt": "2026-12-17T01:41+09:00",
+    "teams": [
+     "KT"
+    ]
+   },
    {
     "title": "'롯데 보유' 부산 vs 광명·천안, 'SSG·KT·삼성 격돌' 인천·수원·대구 구도 확정! 돔구장 각 1곳만 낙점",
     "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5udHF5ZGFwUUtjMnh0Z20xM3A0X0hDYm5Xc1RIRHB1dGNldldIelJLZUVSUkh4NERwbFh0T0poaVh1YVJTMHpXb0J0Mm1LQnFwai1xTUtPOU9qdGVrUkNoNG9VdG1rM01lTHfSAW9BVV95cUxNenZoY3ZHLWNxQ0Z1aVBlS0NXa0hPX0x4OURpZXRkQTRIaTZtOTBNVm1IVWNEcS1sTThIY0RCekRJem5Za2ZuWkJSNU9BdXQ4b0pNVkNsSlRpd2tmSFhUeEVwdlhhY2wwd0hsYS1IMWM?oc=5",
@@ -941,22 +751,26 @@
     "teams": [
      "KT"
     ]
-   },
-   {
-    "title": "'KT 잔류' 김상수 \"3번째 FA 계약 뿌듯…'+1년' 동기부여\"",
-    "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFA3c2taeFV0VmJqOGgxTWlLZVpTSW5mU3VjOF9uY2o4LUVha1hXZGZ4NTREM2lneTVHXzhjVF81VkVQejFnV29fbkwtN1BTZWdkOHp3MTZKWjV6V0xZRDhhUtIBeEFVX3lxTFA2ck50M3pEbXJMQjBjMFJmbXlORkZodjRmNWFBUEpVaHVPSkRPOHRXd3BGcmJVWTVwdXJSOFBmZjktUzBYOWJHcmZvRzNadDZ1aFVDZ2lRZEppMUYzZjBWRmNVT0p2OUVweW1LS3V1bVJLRkhHaDVHVA?oc=5",
-    "source": "뉴시스",
-    "publishedAt": "2026-12-15T10:41+09:00",
-    "teams": [
-     "KT"
-    ]
    }
   ],
   "SSG": [
    {
+    "title": "‘1년 뒤 FA’ 김지찬·박성한 행보 벌써 궁금해…NC 65억원·롯데 35억원 여유, KIA도 여차하면? 흥미진진",
+    "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9CZkk0U2FhUGxYTUR2TGpJNWExbzBFd1pqMHQ3Uk1kNXQzUVBfMDJPa0tCSHI0MU9relVoS3B3N0FSOVdkY2xaLUNvOWhmdml1WUZseXZueXoxYmlDM3lPMA?oc=5",
+    "source": "마이데일리",
+    "publishedAt": "2026-12-16T19:53+09:00",
+    "teams": [
+     "SSG",
+     "KIA",
+     "롯데",
+     "NC",
+     "삼성"
+    ]
+   },
+   {
     "title": "'롯데 보유' 부산 vs 광명·천안, 'SSG·KT·삼성 격돌' 인천·수원·대구 구도 확정! 돔구장 각 1곳만 낙점",
-    "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5udHF5ZGFwUUtjMnh0Z20xM3A0X0hDYm5Xc1RIRHB1dGNldldIelJLZUVSUkh4NERwbFh0T0poaVh1YVJTMHpXb0J0Mm1LQnFwai1xTUtPOU9qdGVrUkNoNG9VdG1rM01lTHfSAW9BVV95cUxNenZoY3ZHLWNxQ0Z1aVBlS0NXa0hPX0x4OURpZXRkQTRIaTZtOTBNVm1IVWNEcS1sTThIY0RCekRJem5Za2ZuWkJSNU9BdXQ4b0pNVkNsSlRpd2tmSFhUeEVwdlhhY2wwd0hsYS1IMWM?oc=5",
-    "source": "머니투데이",
+    "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9rdFY2VVRZV2VxbzQ2cWZZd184a0xQbkJCYTcySXZiOGc4VXN4SzVIYmQ4UkxJMkZWNFItYTIzMzdLVGoySVFSQzF6Z2N0YjVpT0FrWEdSZW9iMEpweUZoWGRZREl5XzNIblgtR3paSkRUNGJMaUE?oc=5",
+    "source": "스타뉴스",
     "publishedAt": "2026-12-16T19:04+09:00",
     "teams": [
      "SSG",
@@ -980,15 +794,6 @@
     "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE8wZXdmVWhySWxQUklDeTJHbTlkdDQxTFUwQk5fTG5xTmNVajZ1VEs0b3d6SmdCZDZULWFKQ0M2bFBIUUtqUFJKQXExWENRS1Y3T1M0OWNhUVFpdkZ3TmJlYjkycUdvSW9FZVHSAW9BVV95cUxQVWViMkJOclNGZjU4ckZER3hSWjk3T2hmRkRkV1VvMU1JNUEyeVlDakY1VF9maWhfRTlqVVVDQUFVLTJxbW1oaGY3cmdVLUVwTWYtVS0zTDlaWV9OM2NkVUNhRFB6YzhiUkh1ZFZYdVk?oc=5",
     "source": "머니투데이",
     "publishedAt": "2026-12-16T11:24+09:00",
-    "teams": [
-     "SSG"
-    ]
-   },
-   {
-    "title": "김광현·이미향, 한국미즈노 2027 브랜드 앰배서더 선정",
-    "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFAtbVFvRnFNTDR2eklsUlcwS21BMjdVU0xvUjF1T29xSEtsSmZCbWJWWWpZQXJGY1BxUGxkdjc5ZVRUOElwWUdjUmFpNGNlQnFfR2llb183S3Y?oc=5",
-    "source": "국민일보",
-    "publishedAt": "2026-12-16T10:28+09:00",
     "teams": [
      "SSG"
     ]
@@ -1039,6 +844,15 @@
     ]
    },
    {
+    "title": "SSG 랜더스, 인천 소외계층 인공관절 수술비 지원…홈런 1개마다 1명 돕는다",
+    "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE16Mkt1b3JfMV8yS0VLN0RkRkpfNi02Q2hsZlF3ZG1Wck5HVVBIT0dwd3dNVkZMMGxnTU5EanV2ZGVsV2N3LUxJU3FVNUhXOTNpd204bzdhN0lrcDdPVUp1OXJSb0t3eXZkbVh3TFNRUDlkZw?oc=5",
+    "source": "톱스타뉴스",
+    "publishedAt": "2026-12-15T15:09+09:00",
+    "teams": [
+     "SSG"
+    ]
+   },
+   {
     "title": "'깜짝' 초대형 다년 계약 소문까지...'FA 최대어' 박성한, '308억' 구자욱 대형 계약 느낌? \"동기부여된다\"→SSG도 일찍이 '재계약' 총력",
     "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1xTGt3emdEdHBza0NkakN3SGFsUEpheU1zNWZXV1VHeUVmUFc2djVXY29ONktXaEdFWVZHYmNub25NQUlHc2hpWEY3T3dhaXIzQWhqTDVJMUtqcUZiVkxZUg?oc=5",
     "source": "마이데일리",
@@ -1083,18 +897,18 @@
     "teams": [
      "SSG"
     ]
-   },
-   {
-    "title": "한국미즈노, 골프 이미향·야구 김광현과 ‘2027 미즈노 브랜드 앰배서더’ 후원 협약식 진행",
-    "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9hZ0lXaW1hblYyNEpOdWl5eDdnVUlVV3ljVjR6el8xU3hVbVdmMTZESXNmRXFEdEd1eU1XOG0xVlRsbC11RFVWZ1FsbGpMTjFwNUFqS1FEMGRXR0JwT2dDZzgycGdjTzB5aUI2SEFYV29wdw?oc=5",
-    "source": "스포츠동아",
-    "publishedAt": "2026-12-15T11:29+09:00",
-    "teams": [
-     "SSG"
-    ]
    }
   ],
   "롯데": [
+   {
+    "title": "부산이 사활 걸었다! 롯데 드디어 새 구장 생기나...'북항 돔구장' 정부 1차 공모 통과, 29일 최종 발표",
+    "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE44ZEVOVTZkbF9aMHB3VzdqT2paaEdwWHB4LWVqQlZzMzRnUTlfenR0NFJTUUlGb3oyME81UFc5dWVmbmhhTWxKb3RBZ1VEMDFaY1Fj?oc=5",
+    "source": "OSEN",
+    "publishedAt": "2026-12-17T00:12+09:00",
+    "teams": [
+     "롯데"
+    ]
+   },
    {
     "title": "'롯데 보유' 부산 vs 광명·천안, 'SSG·KT·삼성 격돌' 인천·수원·대구 구도 확정! 돔구장 각 1곳만 낙점",
     "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5udHF5ZGFwUUtjMnh0Z20xM3A0X0hDYm5Xc1RIRHB1dGNldldIelJLZUVSUkh4NERwbFh0T0poaVh1YVJTMHpXb0J0Mm1LQnFwai1xTUtPOU9qdGVrUkNoNG9VdG1rM01lTHfSAW9BVV95cUxNenZoY3ZHLWNxQ0Z1aVBlS0NXa0hPX0x4OURpZXRkQTRIaTZtOTBNVm1IVWNEcS1sTThIY0RCekRJem5Za2ZuWkJSNU9BdXQ4b0pNVkNsSlRpd2tmSFhUeEVwdlhhY2wwd0hsYS1IMWM?oc=5",
@@ -1108,15 +922,6 @@
     ]
    },
    {
-    "title": "[SW포커스] ‘억’ 소리 나는 스토브리그는 아니지만…롯데도 투자한다",
-    "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE13clRlVm9jWWFfT2JUcXpmaWdhQk1jbEF5dFM3dU14WWpkWWdzSGg0SkVJd1pOc1ZzNGtuVUk1X19QWVZ5RWZzaDZVYlRIakNBWk9fai1jYmhIUmlCWWlzb0VR?oc=5",
-    "source": "스포츠월드",
-    "publishedAt": "2026-12-16T14:21+09:00",
-    "teams": [
-     "롯데"
-    ]
-   },
-   {
     "title": "최동원 아들도 야구선수, 롯데맨을 꿈꿨다…그동안 알려지지 않은 이야기",
     "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9JcmtFRWtOS0NmdjZybVFXV2Z3d0NzY2RTemMtSG9ZSEhkTVFQTHZqazJ3TkphTVctZ1hmVUF4MTZ0UmxVVk04dWVBLUE0RHpLNGF2ODI5MmZkNFhIOFhKcDFB?oc=5",
     "source": "미주중앙일보",
@@ -1126,12 +931,33 @@
     ]
    },
    {
+    "title": "삼성·롯데·한화, 엇갈린 스토브리그 행보…FA 시장 온도 차",
+    "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE55OS1hQXhuaF9HVFdCM1NYQXA5YURiMGR0Q3gzWGZIMWJXMnE4cXRFLVUtcVVmMTNXbzJjRzlCTWtiODVadjV2d3UzdXlKeFk3UWlnZmJraGsybFY1OUpsSTBJa3V5TlBQN0dabHVET2FvTUFBSHNzT2V0TdIBf0FVX3lxTE82Z01ab3JiU3JQTEFGUXozSGNlN2J0V1RIeG50QTBCdUh6azZzTFQ1bk1HUTlEMnlfdk5VT0x1SWJoeV8wa0dfT1VQU2VIMEIzRlVNYThnMWNFcVhTSXRaVGllUFkzaWtrMTlwcG1mMFI5QW9HMmNJb3IxUzQyX2M?oc=5",
+    "source": "데일리스포츠한국",
+    "publishedAt": "2026-12-16T12:53+09:00",
+    "teams": [
+     "롯데",
+     "삼성",
+     "한화"
+    ]
+   },
+   {
     "title": "FA 대신 내실, 롯데의 추운 겨울?…데이터-루틴-그라운드까지, '협치'로 풀어가는 난제들",
     "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE13LUdCWTZ2TUJFcUJvZHQ3TE83VzI3ZEpBYlFMdlZlSmhQazlVb1pYbkNneDVOQjRTZVdOUDZaZ1U3TldYbmNuVzZQUnFINjM5QzVzbEctWWl6WmEzZXNYQkpRamFlOS15WGfSAW9BVV95cUxQa1BncFFxTkJ4V1BTVHRveDNUNGpYYXFHeUtwYk1QNm1Hb1FMTndwZXZQM1ZReXV0ZkJQS21Udll1di1kOUU5UmxQWndIWGhxVEg2RGE3YVY5RjNvZW5lS3dpdGhxTjdnZlNlYzZDNk0?oc=5",
     "source": "머니투데이",
     "publishedAt": "2026-12-16T11:39+09:00",
     "teams": [
      "롯데"
+    ]
+   },
+   {
+    "title": "롯데 팬이 한화 문현빈에 반했다! '타율 0.545-최고 140㎞' 선린중 포수 박성훈 \"작은 키에도 파워와 끈기 있는 모습 닮고 싶다\" [인터뷰]",
+    "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1MdUF3QUxSZGVLcktPMzNRZEFBZGVIUnBkazJ6QTFucjJsZ21fd05aZGVNQTh5aWNRanljNFE4SWQ4MGVwQTFHOTVENEY2VmN5VjRIWVRqTjh5Um5HanNpUWlobUpHTl9fWjFuNm54UTg5eVdrZWc?oc=5",
+    "source": "스타뉴스",
+    "publishedAt": "2026-12-16T11:31+09:00",
+    "teams": [
+     "롯데",
+     "한화"
     ]
    },
    {
@@ -1217,30 +1043,30 @@
     "teams": [
      "롯데"
     ]
-   },
-   {
-    "title": "롯데의 영원한 '10번과 11번'…'스포츠영웅' 최동원에게 바친 이대호의 헌사",
-    "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5KREc0dy1TZzFVSWl3c3psZ2d2VW1tUUd1SzRLbGdnY0JsZld6VWo5M0hQTDRRd2xJNzFyelZRTGRUcUFBM2xJNTBWaHUzQXZUeUp2V3ZKS1ZJVzQycGRqRVhQNVZNTkxCQWJv0gFmQVVfeXFMT0dybXEyZHJmOHAyRXJyUF9LZTRYZFNQLTRaZkFkT3JxMVkxMl9JM0l1RDdUSk9ueFNUS0R1WHUzNmdHczFSb3hpcTJPNzRVRldjSzV0cGVQNVBKWGFqSHhhbVlYb3BB?oc=5",
-    "source": "SBS 뉴스",
-    "publishedAt": "2026-12-15T18:29+09:00",
-    "teams": [
-     "롯데"
-    ]
-   },
-   {
-    "title": "‘전원 규정이닝의 함정’ 아쉬움 남겼던 롯데 에이스 박세웅, 안정감 되찾아야 하는 2027시즌",
-    "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBqQ2FYWFRvVjlmaUl2UjZiaW1rZzgyMHJUQXpRZnhZd2t5S2RrNDlHcThsX1ktQVE0cF9YZG5TbzJvWG94eHdUSGlXNjBGUlZNdFROLUxOV3pJRUpfMFM0aGhRMzYxcVdZQ01oUXd5bG9xUQ?oc=5",
-    "source": "스포츠동아",
-    "publishedAt": "2026-12-15T15:38+09:00",
-    "teams": [
-     "롯데"
-    ]
    }
   ],
   "한화": [
    {
+    "title": "\"돌고 돌아 페라자인가, 아니면 하이 리스크 아웃맨?\"… 한화 외인 타자 결정 늦어지는 진짜 이유",
+    "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9TZzJhbkF2Wi13a0FhNG1vQ2FZOG1UV01McFlLbXBuVnNMWjVSRkY4RmJYd0VfR3BtdUFRS2FWVUd2LUR3WFE2eDBWakdGNTNobWUyeU0xelJLcWNZTjJlUHBKNklHc2tsc0FYMTNhcFRtSHdld0pPdFBoN1dvQQ?oc=5",
+    "source": "스포츠조선",
+    "publishedAt": "2026-12-17T01:22+09:00",
+    "teams": [
+     "한화"
+    ]
+   },
+   {
+    "title": "\"야구 말고 다른 일도 하는데…\" KBO 최초! 한화 방출 투수 제2의 인생, 이탈리아 야구 기적 이어간다",
+    "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5wTzVKcjgyWHVXbjFReHZheUI4Wk9iMzQ2b29DakZVN2UydjMwQWFQQ3VGbFBXR1JWejVtZ2RxSUZuVVJOczdodS1seVhFYzFCWmFRLWw5bV8yS2ZuQy1xMFJianlERjJETWfSAW9BVV95cUxOblZ4RkpqNXRFMVBWOVZ6MGFHcTlMRk1ZYU1MUVVMMzZpUE5fS2RaQm9HYlVkUG5IU29MaTU1b1NGM0FmRlhpcGNtV0NtN29pUmpzVmxpbjYxbHBKY2tpQjdQTGhpdURmMG5WR3Bud28?oc=5",
+    "source": "머니투데이",
+    "publishedAt": "2026-12-17T01:17+09:00",
+    "teams": [
+     "한화"
+    ]
+   },
+   {
     "title": "한화 구단 발표! 정원일 디지털마케팅팀 프로, 4년의 열애→19일 결혼 골인한다 \"항상 밝은 에너지로 힘이 돼 준 아내 고맙다\"",
-    "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9ETkloQW9yWU1fMm1CS0NJOUZFdHVkV1RPYmdUbFlCeU5wSzlLLTJDN2stZml0ZWtzalRYb1I0dG1CV1RmaW5mZUU3MEVhbWkycklwOWhWQ0JtY21NY00yclNOSGJhQQ?oc=5",
+    "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9qREU3RUJGc1N1dXVHWHJzZUFOb0E5UW9CQXlYQzZLODJfUWQyenR3cldPQ1hWSW9pamQxTkNVaTJMVUdCUVowRHpkLWpfMk9UaVlRcXJzQWJVUi1BS2UwZA?oc=5",
     "source": "마이데일리",
     "publishedAt": "2026-12-16T22:41+09:00",
     "teams": [
@@ -1267,11 +1093,22 @@
    },
    {
     "title": "'과거의 영광 버리고' 생각 뒤집었다…한화 7년 차 사이드암, 日 요코하마 단기유학 '신의 한 수' 되나",
-    "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNbkF0RjBXQlZyanM5THRMMjdpQkpVckQwWGRscmtZRGhsaElaaEFLUDVMRmhSS3RkZDdzRXlPV1NmdTZrN3hONmF0b3B0WlJsa2k2akVPLWJYV29rTUI1SnQ1UDZXUWJHbTFEOFpzVXEtVzlRLUFvSDBqZ2hFczVNODBSYw?oc=5",
-    "source": "조선일보",
-    "publishedAt": "2026-12-16T13:57+09:00",
+    "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE42Y2RDcEtRRGhBWlUtV0NPWFFidmF6MVhLTVBtY21UazN6aGxkMU4wM0FSNGYyUFpNM2tJUkkyVjFPU1IxNVBQNzlxNUx1MVBCekFqTg?oc=5",
+    "source": "OSEN",
+    "publishedAt": "2026-12-16T13:55+09:00",
     "teams": [
      "한화"
+    ]
+   },
+   {
+    "title": "삼성·롯데·한화, 엇갈린 스토브리그 행보…FA 시장 온도 차",
+    "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE55OS1hQXhuaF9HVFdCM1NYQXA5YURiMGR0Q3gzWGZIMWJXMnE4cXRFLVUtcVVmMTNXbzJjRzlCTWtiODVadjV2d3UzdXlKeFk3UWlnZmJraGsybFY1OUpsSTBJa3V5TlBQN0dabHVET2FvTUFBSHNzT2V0TdIBf0FVX3lxTE82Z01ab3JiU3JQTEFGUXozSGNlN2J0V1RIeG50QTBCdUh6azZzTFQ1bk1HUTlEMnlfdk5VT0x1SWJoeV8wa0dfT1VQU2VIMEIzRlVNYThnMWNFcVhTSXRaVGllUFkzaWtrMTlwcG1mMFI5QW9HMmNJb3IxUzQyX2M?oc=5",
+    "source": "데일리스포츠한국",
+    "publishedAt": "2026-12-16T12:53+09:00",
+    "teams": [
+     "한화",
+     "삼성",
+     "롯데"
     ]
    },
    {
@@ -1351,40 +1188,18 @@
      "LG",
      "두산"
     ]
-   },
-   {
-    "title": "‘4년 연속 꼴찌’ 키움도 12억 썼다…조용한 9위 한화·7위 롯데, 이대로 겨울 끝나도 괜찮나",
-    "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9WQkt5eWMxMGhhSTR1WFJKTU1sY3R3YXZaZGpGaEdBMDB5SjdrN28tWjN4d3hPbG5peF92UE4xWmhPWjk1T2ctOEdGV1V6Ujd6bHhzTGEycVQzdjdkcjVDRjdhaEk2U185dWfSAW9BVV95cUxQTjE1QnVacmlWSXcxSWUtN01YckVwdDlhcjl3aTBfc2JfbmNrNlZ3eldoVFk1MmpXek5KbDZZTm1qQmRaY3h2QWRhWGNDMklILTkxaVF3bkUxWjJremZqZ0RFdExhNTRmc2ZRenRxZWM?oc=5",
-    "source": "머니투데이",
-    "publishedAt": "2026-12-16T01:10+09:00",
-    "teams": [
-     "한화",
-     "롯데",
-     "키움"
-    ]
-   },
-   {
-    "title": "삼성은 원태인에게 195억원 쐈지만 LG와 한화는 못 움직였다…10억원도 안 되는 아슬아슬한 천장",
-    "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9LSG41eWFFX1RJb18xanF6dkd6Wlo3djZPaDhvU0w0RGFsUTVWSm9sUy1LeFpzZEUxZ2d4YXVMUFRZMlo5d2xGdjhTUk44anNsUWI3aEk1NUtoZ3d1WWE0aA?oc=5",
-    "source": "마이데일리",
-    "publishedAt": "2026-12-15T22:48+09:00",
-    "teams": [
-     "한화",
-     "삼성",
-     "LG"
-    ]
-   },
-   {
-    "title": "\"한와 우승하면 반지 만들어줄게\" 류현진도 '감격'...'한화에서 단 6주 생활→헌신' 외인 살림꾼, 드디어 해냈다! 윈터리그 '첫 승'",
-    "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9fZGFwUU16NlZaSnNMdGt5d2lCOEJscUFfV0lxdGRnQW9NdlN4aTVGQkp3ZXRoWXJ5TVJBTUdCUW52SmMtR1NTUXppcHdBWEZxREFjbUdBNkJzQUJELWhJUA?oc=5",
-    "source": "마이데일리",
-    "publishedAt": "2026-12-15T20:32+09:00",
-    "teams": [
-     "한화"
-    ]
    }
   ],
   "NC": [
+   {
+    "title": "“연말 바쁘게 보내고 싶어요”…‘커터 장착’ 예고 구창모, 꾸준한 활약 약속",
+    "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5MWU1SaVRWdTg4Z0lGVUlMa2RRS09pR3lWRDdpYjRTUHBJbHY5MlE3ejdNZVEtWHNXUjhma3JMZ2F2bktNS05QMWxYVENZdjNSdTU0eksxZWdmSWlEaDdDYUxkcVBXc1FVcDdSSExNX3Y2dw?oc=5",
+    "source": "스포츠동아",
+    "publishedAt": "2026-12-17T00:01+09:00",
+    "teams": [
+     "NC"
+    ]
+   },
    {
     "title": "\"나눔 전할 수 있어서 뜻깊다\"…NC의 따뜻한 연말 나눔, 응원배트 700개 후원했다",
     "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOSG96VnNQRmhwVDAtVUZxNHRoN01sMnp3eDBNV2hiTzE5NFh3amYtWWw0OXFBZlNGa05zdHAwMU15eVdQUVdWRTkyYWlhbHBXWVNPZ0gyaTRZZFFMb1Q2bVVtWTR0LWlYaWVFZDNPV0tnR1k3eFduVzc4ZDlodkl5NUJ1MA?oc=5",
@@ -1477,6 +1292,17 @@
     ]
    },
    {
+    "title": "국내투수 전성시대 열린다?…곽빈·구창모·안우진·원태인 등 경쟁 치열",
+    "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFB2cGhZM3VvcU10UWFGbWlWbVpzaU9GbUcyWDAzdVM2MEdmZXNxN2ZDcjZySzVXQnBRMm9Za1dBYWl4b093UVd3R2hxS0ExdjRBUS12WmV4ZXAxd3Q3Nkh2SHR4cHRQSWExdkhjU2MxZy0xQQ?oc=5",
+    "source": "스포츠동아",
+    "publishedAt": "2026-12-16T11:30+09:00",
+    "teams": [
+     "NC",
+     "삼성",
+     "두산"
+    ]
+   },
+   {
     "title": "NC 다이노스 대표이사에 이재준",
     "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1oVnJzbDRNMXUzLXlnWVRPR2tmUFdNZUxkb2YyN1ZDSjlIdGtzV1VVbmtsZDdFOVBUVVBQTUE4MmFFM0lGcG5ScnVLZ3RCQzM2M3piVXdOUEExdDhwZXh1QjRGUVo3MDJDUGJmcENlcmpLakRiSkJacVRRbw?oc=5",
     "source": "서울신문",
@@ -1502,41 +1328,33 @@
     "teams": [
      "NC"
     ]
-   },
-   {
-    "title": "[공식발표] NC 다이노스, 5년 만에 대표이사 교체...이재준 신임대표 \"선수단과 프런트가 전문성 발휘하도록 지원\"",
-    "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5sU1hjYmhvN0tGX1E4ZnVGZU1nX3A1TVZlRS1LTUNwUGFfbEdYdHpYWVFMVzRZSjJicVFIdHFCWUVJSFBQZmN4dHZfV0dvREFHU2ZnWkZQNXpPYWF1UkRiRQ?oc=5",
-    "source": "마이데일리",
-    "publishedAt": "2026-12-15T16:04+09:00",
-    "teams": [
-     "NC"
-    ]
-   },
-   {
-    "title": "NC 다이노스 새 대표에 이재준 본사 부사장",
-    "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9heDBfVlZXalZDWWZNOGZxb2lVUENrRUljblp1ZlJmR3BIb2ZPdzJyaGttTFQ4SGwxVzVTbDMxTDdJTlZTRGRYcTNhczhpQVNJVXl0V3dNMDZVN1QxeE1pLVJlS3dJWEItN2FuQXoxdXl3WGFK0gFmQVVfeXFMTTdIYTgwM19iR2VZYkZFOC03dVFlZWtLal8xeGtzUkRzT0FZR3Vqa0VyQ0RfWlFrVUl0a0wxVTFDWGNXNV9NbkVyYVhIQ3NXalVaeXF5ZUI3aXBRTXk1M0g4R1p3eS1n?oc=5",
-    "source": "동아일보",
-    "publishedAt": "2026-12-15T15:57+09:00",
-    "teams": [
-     "NC"
-    ]
    }
   ],
   "키움": [
    {
-    "title": "16억 계약금 안긴 ‘키움의 오타니’ 하현승…“내년 신인왕 목표”",
-    "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9jczFacjc3dndselRUb2Y2U2llYWNaQ0dNVGpZY1hrNm9ncFlNbmFZNnQ5WVlxRGhZZnJkYWJYdEpuaGFyZ25yQjFWZkE4S2F4UFFjMHp6SGpNcEg0cHVxRG5aUm93eWpkLWw0X25XVDhod1Uy0gFmQVVfeXFMTy1BRHJXX3BNQzZfckktRV9WNE1USXBVUUhUWVV2dDBqX1lHQndIQUQtd04yMmxKcjFhd1lVMy1CejVLTlJxOXhQUmVHY3FCd2hROEhzSkFIMl9SRlZLRFdHUmNfcWtB?oc=5",
-    "source": "동아일보",
-    "publishedAt": "2026-12-16T16:53+09:00",
+    "title": "'FA인데 에이전트도 없이' 해외여행 다녀온 김호령의 배짱…믿는 구석 있었나? KIA와 협상 본격화→키움은 \"아직 접촉 없다\" 관망",
+    "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE4xay1iZjgtN2hQbU1iSzVKbzhyclkyZm5GeHoyV3RaWnpyTmF0bHRsZkJHQVZoTzFnUEEtbFI1LVlwMk5UeUhJOGcyT1BaS2ppRUhGakgzM09mWS1yT1NudXc5SkszQk5lcmFvazFMMlZra0MxOXgwOXlPcGVJUQ?oc=5",
+    "source": "스포츠조선",
+    "publishedAt": "2026-12-17T00:56+09:00",
+    "teams": [
+     "키움",
+     "KIA"
+    ]
+   },
+   {
+    "title": "스토브리그서 달라진 키움...내년 탈꼴찌 기대감",
+    "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5GS29PQ0VSTVF1ZkhDQzl1Y0xFaWxfMkVWYm9scF9FVk1ZamdyTnM3Y0pSdUtpUnluU0daNTdmVmZvWTFTLUxHZExXOUJXYUYwMU8wZnlMWTRCMjRieXc?oc=5",
+    "source": "YTN",
+    "publishedAt": "2026-12-16T23:00+09:00",
     "teams": [
      "키움"
     ]
    },
    {
-    "title": "‘일단’ 2026년은 모두 샐러리캡 ‘준수’→2027년은 모른다?…그리고 ‘키움’ [SS포커스]",
-    "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFAyLTJxZkNSQ0FESVUtMm41X1V2MDNpa2t4d25Dc0pUZXRjT291MHBPamJ6WkxzeWN2U3IwQzFlVHd0U2ZMM0tvOXBWZ3J3UlFDUDBuWVdwb3g?oc=5",
-    "source": "스포츠서울",
-    "publishedAt": "2026-12-16T16:04+09:00",
+    "title": "16억 계약금 안긴 ‘키움의 오타니’ 하현승…“내년 신인왕 목표”",
+    "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9jczFacjc3dndselRUb2Y2U2llYWNaQ0dNVGpZY1hrNm9ncFlNbmFZNnQ5WVlxRGhZZnJkYWJYdEpuaGFyZ25yQjFWZkE4S2F4UFFjMHp6SGpNcEg0cHVxRG5aUm93eWpkLWw0X25XVDhod1Uy0gFmQVVfeXFMTy1BRHJXX3BNQzZfckktRV9WNE1USXBVUUhUWVV2dDBqX1lHQndIQUQtd04yMmxKcjFhd1lVMy1CejVLTlJxOXhQUmVHY3FCd2hROEhzSkFIMl9SRlZLRFdHUmNfcWtB?oc=5",
+    "source": "동아일보",
+    "publishedAt": "2026-12-16T16:53+09:00",
     "teams": [
      "키움"
     ]
@@ -1582,18 +1400,6 @@
     ]
    },
    {
-    "title": "지갑 연 키움, 정철원·고종욱·함덕주 '이례적 폭풍 영입'…반등 신호탄 쏠까",
-    "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE0zR2lnZUxjT1A0SUVXYVBHZEFxR2lMMVpBdGRQeDJaR3F6TFRKUHFHRXhxMGx6cGRkczU2ZjN6SHhtMDRjd29rUFQ1cHRrRW9WTUE?oc=5",
-    "source": "노컷뉴스",
-    "publishedAt": "2026-12-16T09:45+09:00",
-    "teams": [
-     "키움",
-     "KIA",
-     "LG",
-     "롯데"
-    ]
-   },
-   {
     "title": "맞바꾸고, 끌어모으고…이례적 외부선수 영입 키움, 그런데 말입니다…",
     "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBWTnVkYXR5SjBUQ0Qxc1ZzaVhMRnJYOWhRbjlBTW5sS3FMQ1A4QkVzeElCanh6OXdOR2c0bTRYTDN2Y0ZzYkxuWGhmZFRiV2NCcDRWQ3dxaTZ5Q1lIZGfSAWNBVV95cUxNZG5oaWRBNVhQNnBreDdtd0ZueGR0YWlMUk5ENm8zVGcxa2R1blBwaXRXaW9COWlKeWMyWUVxcV9XQm1lcWdrTWRNdUViSkRBaVhLYWdFX2xPOUVWa1Nyak05MlE?oc=5",
     "source": "스포츠경향",
@@ -1614,15 +1420,6 @@
     ]
    },
    {
-    "title": "프로야구 전 구단 ‘샐러리캡’ 준수…키움은 48억으로 최하위",
-    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1Cc0pBQjFLSnNKeXpjNS1OcVZhcGlGdENkeDJzQjREeTlmVFJ4REhWbnNQMmUyVWVnODJ4LWVGU0N5ZWI5WXhEeDl2RV9YaTJsY1lJU0MwWU1xM2c?oc=5",
-    "source": "KBS 뉴스",
-    "publishedAt": "2026-12-15T17:18+09:00",
-    "teams": [
-     "키움"
-    ]
-   },
-   {
     "title": "[오피셜] 함덕주·고종욱 외 영입 더 필요해…키움, 샐러리캡 하한액 총 11억 7494만원 모자르다",
     "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBPVV9iOGY0MWktVkR0MzJPNFBqQVBvWDk1Ym1tQ2FEekhXMmdSQy1LcExRRmFHWGxmcHo5Rl82OW9Nc1V3cEhhVGpSbTlHalc3TE1laGdBRWx4T2VJQzVtS1k1YUxJRDlpWnBTakxyOGxyQW00NjhWRHZtb2Q4Zw?oc=5",
     "source": "스포츠조선",
@@ -1634,10 +1431,29 @@
     ]
    },
    {
+    "title": "프로야구 전 구단 ‘샐러리캡’ 준수…키움은 48억으로 최하위",
+    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1Cc0pBQjFLSnNKeXpjNS1OcVZhcGlGdENkeDJzQjREeTlmVFJ4REhWbnNQMmUyVWVnODJ4LWVGU0N5ZWI5WXhEeDl2RV9YaTJsY1lJU0MwWU1xM2c?oc=5",
+    "source": "KBS 뉴스",
+    "publishedAt": "2026-12-15T17:18+09:00",
+    "teams": [
+     "키움"
+    ]
+   },
+   {
     "title": "[공식발표] '충격 결과' 1위 LG 137.2억인데 꼴찌 키움 48억 실화? 韓 연봉 상위 40명 합계 발표→샐러리캡 위반 구단 없다",
     "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE81aXBhTmE5bEJOWllvNEhXU3NzbDdVY2tNX2lXYjJvZnlmSENfaHY3U0FUam04VHU0WllTRzRQNXV1VkUyZERtSExuX0dTRFY3LVNiTS1nLXoySzRPS1RmWE1B?oc=5",
     "source": "미주중앙일보",
     "publishedAt": "2026-12-15T17:12+09:00",
+    "teams": [
+     "키움",
+     "LG"
+    ]
+   },
+   {
+    "title": "프로야구 LG, 연봉 상위 40명 총액 137억원으로 1위…키움은 48억원",
+    "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE10azUyVlRHV05wZ0g0Y1FpLUl2N2p1SGpCUEZsNG1FMWJHUDJBRDZNemp2V2IxSElBNGtORk82cGZqTk5icUdSTU82dTZQX1FiSDRlQ3VHeHhyeHJCNWd2R9IBeEFVX3lxTE9FMkRUUDk1WF9HNTA2YmlvSHBFcDVkdFlKbm12SzlDOWFhUTlpM01jVXhwanlBR05OY2xQRjhQOWVhaGY1ZERUNWwyWG5BWV9uSGZQTVN4NUtLV2dubERlOUdZQUU5MUE4RGlDOThucmQ3Zm5iM3pNRg?oc=5",
+    "source": "뉴시스",
+    "publishedAt": "2026-12-15T16:56+09:00",
     "teams": [
      "키움",
      "LG"
@@ -1661,16 +1477,6 @@
     "teams": [
      "키움",
      "삼성",
-     "LG"
-    ]
-   },
-   {
-    "title": "1위 LG(137억)의 3분의 1 수준… 키움 48.9억 충격 성적표, 내년 하한액(60억) 도입에 '비상'",
-    "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBCaS1ZRVNlTFhabXJ4RW1tUEYyZjU1dmFoanpQcVVNaWUzWTM5S29oMmlmMXdjMS1NX0hxeVVQbXNydmt1QUxoS0dVZlpFRmNTckU4bFNCVjJFdw?oc=5",
-    "source": "파이낸셜뉴스",
-    "publishedAt": "2026-12-15T16:11+09:00",
-    "teams": [
-     "키움",
      "LG"
     ]
    }
